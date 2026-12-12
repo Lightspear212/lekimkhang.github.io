@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9e9e9;
+    color: #333;
+    padding: 30px 15px;
+}
+
+.cv-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.left-column {
+    background: #30333a;
+    color: white;
+    padding: 30px 25px;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+
+
+.left-column section {
+    margin-bottom: 28px;
+}
+
+.left-column h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #777;
+    padding-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.left-column p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.left-column i {
+    width: 22px;
+    color: #d5d5d5;
+}
+
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill p {
+    margin-bottom: 6px;
+}
+
+.progress {
+    width: 100%;
+    height: 8px;
+    background: #666;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: white;
+    border-radius: 10px;
+}
+
+
+
+.right-column {
+    padding: 40px 35px;
+}
+
+ 
+
+.cv-header {
+    margin-bottom: 35px;
+    border-bottom: 2px solid #444;
+    padding-bottom: 20px;
+}
+
+.cv-header h1 {
+    font-size: 34px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.cv-header h3 {
+    font-size: 17px;
+    color: #555;
+    letter-spacing: 2px;
+}
+
+
+
+.cv-section {
+    margin-bottom: 30px;
+}
+
+.cv-section h2 {
+    font-size: 19px;
+    color: #333;
+    border-bottom: 2px solid #444;
+    padding-bottom: 9px;
+    margin-bottom: 18px;
+}
+
+.cv-section h2 i {
+    margin-right: 8px;
+}
+
+.item {
+    margin-bottom: 22px;
+}
+
+.item h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.item h4 {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 7px;
+}
+
+.item p {
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+
+@media (max-width: 700px) {
+    .cv-container {
+        grid-template-columns: 1fr;
+    }
+
+    .left-column,
+    .right-column {
+        padding: 25px;
+    }
+
+    .cv-header h1 {
+        font-size: 27px;
+    }
+}
